@@ -16,7 +16,7 @@
 
 # mlboh v0.0.1
 
-## Example of project for Software&Computing course (aa 2024-25)
+## Example of project for Software&Computing course (aa 2025-26)
 
 This is an example project developed during the Software&Computing course of the Applied Physics curriculum in collaboration with the students.
 
@@ -72,35 +72,7 @@ The `mlboh` package could be easily used via command line (after installing the 
 
 The full list of available flags for the customization of the command line could be obtained by calling:
 
-```bash
-$ mlboh --help
-
-usage: mlboh [-h] [--data DATA [DATA ...]] [--input INPUT] [--num-workers NUM_WORKERS] [--mean] [--std] [--min] [--max] [--count] [--sum] [--variance] [--all]
-                 [--output OUTPUT] [--version]
-
-Evaluate the main statistics of a given set of data.
-
-optional arguments:
-  -h, --help            show this help message and exit
-  --data DATA [DATA ...], -d DATA [DATA ...]
-                        The input data for which statistics will be computed. It should be a list of numbers separated by spaces. If not provided, an input file must be
-                        specified using --input. Example: --data 1.0 2.5 3.6 4.2
-  --input INPUT, -i INPUT
-                        The input file from which to read the data. If not provided, data must be passed as a positional argument.
-  --num-workers NUM_WORKERS, -n NUM_WORKERS
-                        The number of worker threads to use for parallel computation. Default is 4.
-  --mean, -mu           Compute the mean of the data.
-  --std, -S             Compute the standard deviation of the data.
-  --min, -m             Compute the minimum value of the data.
-  --max, -M             Compute the maximum value of the data.
-  --count, -c           Count the number of elements in the data.
-  --sum, -s             Compute the sum of the data.
-  --variance, -V        Compute the variance of the data.
-  --all, -A             Compute all statistics (mean, std, min, max, count, sum, variance).
-  --output OUTPUT, -o OUTPUT
-                        The output file to save the computed statistics. If not provided, results will be printed to stdout.
-  --version, -v         Get the current version installed
-```
+**TODO**
 
 ### Python script
 
@@ -122,30 +94,11 @@ print(es.all)
 
 ## Testing
 
-A full set of testing functions is provided in the [test](https://github.com/Nico-Curti/mlboh/blob/main/test) directory (**this is another task on which you can work yourself**).
-The tests aim to cover the full set of APIs proposed in the `mlboh` package.
-If you want to contribute in the development of the library, please ensure that your new features will not affect the test results.
-If you want to add new graphomic features, please add a new test branch which cover as much as possible your codes.
-
-The tests are performed using the [`pytest`](https://github.com/pytest-dev/pytest/) Python package.
-You can run the full list of tests with:
-
-```bash
-python -m pytest ./test/ --cov=mlboh --cov-config=.coveragerc
-```
-
-in the project root directory.
-
-The continuous integration using `github-actions` tests each function in every commit, thus pay attention to the status badges before use this package or use the latest stable version available.
+**TODO**
 
 ## Table of contents
 
-Description of the folders related to the `Python` version.
-
-| **Directory**                                                                        |  **Description**                                                             |
-|:-------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------|
-| [notebook](https://github.com/Nico-Curti/mlboh/blob/main/notebooks) | `Jupyter` notebook with some examples of code optimization.             |
-| [mlboh](https://github.com/Nico-Curti/mlboh/blob/main/mlboh)          | List of `Python` scripts for `mlboh` analysis. |
+**TODO**
 
 ## Contribution
 
