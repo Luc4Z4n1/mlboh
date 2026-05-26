@@ -68,11 +68,11 @@ You can use the `mlboh` library into your Python scripts or directly via command
 
 ### Command Line Interface
 
-The `mlboh` package could be easily used via command line (after installing the library!) by simply calling the `mlboh` program.
+The 'mlboh' package can be used directly via command line using the following sintax
 
-The full list of available flags for the customization of the command line could be obtained by calling:
-
-**TODO**
+```bash
+put here message that bash tell you
+```
 
 ### Python script
 
